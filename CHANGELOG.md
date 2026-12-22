@@ -6,6 +6,12 @@ All notable changes to `tilttek/larp-rules-quiz` will be documented in this file
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
 
+## 0.1.1-alpha - 2026-12-22
+
+### Security
+
+- Requires `tilttek/quiz` 0.2.1-alpha, its latest security release; earlier versions are no longer accepted.
+
 ## 0.1.0-alpha - 2026-12-08
 
 ### Added
